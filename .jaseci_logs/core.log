@@ -1,0 +1,10 @@
+2025-09-26 09:26:25,176 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 09:32:40,165 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7e8c06d08bb0>
+2025-09-26 09:32:40,166 - ERROR - compile_jac: first.jac: Invalid syntax in Jac code!
+2025-09-26 09:32:40,166 - ERROR - compile_jac: first.jac: line 1:0 - unparsed:first.jac:0:0: - mismatched input 'def' expecting {<EOF>, 'version', 'type', 'graph', 'node', 'import', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 09:32:40,166 - ERROR - register: first.jac: Code not registered
+2025-09-26 09:39:49,547 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7518f0b9c8b0>
+2025-09-26 09:39:49,548 - ERROR - compile_jac: first.jac: Invalid syntax in Jac code!
+2025-09-26 09:39:49,548 - ERROR - compile_jac: first.jac: line 1:0 - unparsed:first.jac:0:0: - mismatched input 'def' expecting {<EOF>, 'version', 'type', 'graph', 'node', 'import', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 09:39:49,548 - ERROR - register: first.jac: Code not registered
